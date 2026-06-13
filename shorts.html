@@ -1,0 +1,687 @@
+<!doctype html>
+<html>
+<head>
+<title>
+</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>      
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fjalla+One&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kedebideri:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<style>
+       
+
+*{
+            
+margin:0;
+            
+padding:0;
+            
+box-sizing:border-box;
+        
+}
+ 
+body{
+cursor:pointer;
+
+}    
+.overall{
+width:100vw;
+height:100vh;
+position:relative;
+} 
+
+header{
+width:100vw;
+height:8%;
+background:white;
+position:fixed;
+display:flex;
+ 
+flex-direction:column; 
+
+}
+
+nav{
+            
+height:100%;
+            
+width:100%;
+                      
+display:flex;
+ 
+justify-content:space-evenly;           
+
+}
+        
+
+.leftnav{
+ 
+height:100%;
+width:22%;
+background:white;
+position:relative;           
+
+display:flex;
+            
+align-items:center;
+ 
+gap:5%; 
+}
+       
+.threelines{
+            
+height:40px;
+           
+width:40px;
+           
+border-radius:50%;
+  
+margin-left:9%;
+display:flex;
+align-items:center; 
+justify-content:center;         
+        
+}
+ 
+.threelines>i{
+font-size:24px;
+}
+
+            
+.threelines:hover{
+            
+background:lightgrey;
+        
+}
+       
+.youtubelogo{
+display:flex;
+align-items:center;
+font-family:Fjalla One;
+} 
+ 
+.fa-youtube{
+color:#E60923;
+font-size:25px;
+}
+     
+
+.leftnav>button{
+display:none;
+width:120px;
+position:absolute;
+top:35px;
+left:80px;
+box-shadow:3px 3px  grey;
+}
+.youtubelogo:hover+button{
+display:block;
+}
+
+
+.centernav{        
+
+height:100%;
+width:58%;
+display:flex;
+  
+justify-content:center;          
+align-items:center;
+
+
+position:relative;
+}      
+
+form{
+ 
+display:flex;
+          
+} 
+
+
+
+input{
+  
+border:2px solid  lightgrey;
+            
+            
+border-top-left-radius:30px;
+            
+border-bottom-left-radius:30px;
+      
+height:30px;
+             
+width:400px;
+outline:none;
+
+}
+
+input:focus{
+border:2px solid blue;  
+width:450px;
+padding-left:10%;
+}
+
+input:focus::placeholder{
+padding-left:25px;
+}
+
+ 
+
+.centernav>form>i{
+font-size:20px;
+position:absolute;
+top:17px;
+
+border:none;
+display:none;
+
+} 
+
+
+input:focus+.fa-magnifying-glass{
+ 
+display:block;
+}
+        
+.endicon{
+              
+height:30px;
+             
+width:30px;          
+border:2px solid lightgrey;
+          
+border-left:none;
+border-top-right-radius:30px;
+            
+border-bottom-right-radius:30px;
+ 
+position:relative;
+}
+.endicon>i{
+height:25px;
+width:25px;
+position:absolute;
+top:3px;
+right:5px;
+}
+.endicon:hover{
+background:lightgrey;
+}
+.hidebutton{
+height:20px;
+width:50px;
+border-radius:2px;
+outline:none;
+border:none;
+color:grey;
+
+position:absolute;
+top:40px;
+right:200px;
+box-shadow:2px 2px  grey;
+display:none;
+}             
+          
+.endicon:hover+.hidebutton{
+             
+outline:none;
+            
+display:block;         
+}
+ 
+   
+.mic{
+            
+height:40px;
+            
+width:40px;
+            
+border-radius:50%;
+            
+background:#E4EDED;
+            
+margin-left:5px;
+   
+display:flex;
+justify-content:center;
+align-items:center;     
+}
+  
+.mic>i{
+font-size:20px;
+}
+.hidevoicehint{
+height:19px;
+width:120px;
+background:grey;
+border-radius:5px;
+color:white;
+font-size:12px;
+
+position:absolute;
+top:43px;
+right:100px;
+}
+.hidevoicehint{
+display:none;
+}
+.mic:hover+.hidevoicehint{
+display:block;
+}
+
+.mic:hover{
+            
+background:lightgrey;
+        
+}
+        
+
+.rightnav{
+ 
+
+height:100%;
+width:20%;          
+
+display:flex;
+
+align-items:center;
+justify-content:space-around;
+position:relative;       
+}
+  
+
+.create{
+           
+height:40px;
+            
+width:100px;
+            
+border-radius:20px;
+ 
+font-family:calibri;
+background:#E4EDED;           
+
+display:flex;
+ 
+gap:7px;           
+align-items:center;
+            
+justify-content:center;
+
+position:relative;        
+}
+ 
+.create>a>i{
+position:absolute;
+top:12px;
+left:8px;
+font-size:20px;
+}       
+  
+.create:hover{
+            
+background:lightgrey;
+        
+}
+  
+.bell{
+height:50px;
+width:50px; 
+border-radius:50%;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+.bell>a>i{
+font-size:25px;
+}
+.bell:hover{
+background:#E4EDED;
+
+} 
+.hidenotification{
+background:grey;
+color:white;
+font-size:12px;
+display:none;
+height:19px;
+width:70px;
+border-radius:5px;
+
+position:absolute;
+left:130px;
+top:45px;
+}
+.bell:hover+.hidenotification{
+display:block;
+}
+
+.profile{
+height:30px;
+width:30px;
+border-radius:50%;
+background:linear-gradient(90deg,green,yellow,red,silver,blue);
+color:white;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+.rightnav>.fa-ellipsis-vertical{
+display:none;
+}
+
+
+
+.container{
+width:100%;
+height:91.5%;
+
+position:absolute;
+top:8%;
+display:flex;
+gap:1%;
+}
+
+aside{
+height:100%;
+width:5%;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+.plus{
+height:25px;
+width:25px;
+border-radius:50%;
+background:white;
+display:none;
+}
+
+.home,.shorts,.subscriptions,.you{
+height:14%;
+width:90%;
+font-family:Lato;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+}
+
+.home>a>img,.shorts>a>img,.subscriptions>a>img,.you>a>img{
+height:25px;
+width:25px;
+}
+.home>a,.shorts>a,.subscriptions>a,.you>a{
+font-size:13px;
+}
+.home:hover{
+background:lightgrey;
+border-radius:8px;
+}
+.home>a>img:focus{
+background:red;
+}
+.shorts:hover{
+background:lightgrey;
+border-radius:8px;
+}
+
+.subscriptions:hover{
+background:lightgrey;
+border-radius:8px;
+}
+
+.you:hover{
+background:lightgrey;
+border-radius:8px;
+}
+
+.home>a:focus,.you>a:focus,.subscriptions>a:focus,.shorts>a:focus{
+color:red;
+}
+a{
+color:black;
+text-decoration:none;
+}
+main{
+height:100%;
+width:94%;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.shortcenter{
+height:90%;
+width:30%;
+border-radius:10px;
+
+display:flex;
+}
+
+.short1{
+height:100%;
+width:90%;
+border-radius:10px;
+margin:auto;
+position:relative;
+}
+
+.short1>video{
+height:100%;
+width:100%;
+border-radius:10px;
+box-shadow:5px 5px 10px lightgrey,-5px -5px 10px lightgrey;
+}
+
+
+
+.shortscol{
+width:10%;
+height:100%;
+
+display:flex;
+flex-direction:column;
+justify-content:space-around;
+}
+
+.shortscol>i{
+font-size:25px;
+}
+
+
+
+
+
+
+
+
+
+@media (max-width:575px){
+
+.overall{
+height:100vh;
+width:100vw;
+}
+
+header{
+display:none;
+}
+aside{
+display:none;
+}
+.shortcenter{
+width:90vw;
+height:90vh;
+
+}
+
+}
+
+
+@media screen and (min-width:576px) and (max-width:767px){
+.overall{
+height:100vh;
+width:100vw;
+}
+
+header{
+display:none;
+}
+aside{
+display:none;
+}
+.shortcenter{
+width:80vw;
+height:80vh;
+
+}
+
+}
+
+
+@media screen and (min-width:768px) and (max-width:991px){
+
+.hidevoicehint{
+right:1px;
+}
+
+.hidebutton{
+right:50px;
+}
+.hidenotification{
+left:100px;
+}
+}
+
+</style>
+</head>
+<body>
+<div class="overall">    
+<header>
+      
+<nav>
+<div class="leftnav"> 
+      
+<div class="threelines"><i class="fa-solid fa-bars"></i></div>
+       
+
+<div class="youtubelogo">
+<i class="fa-brands fa-youtube"></i>
+<p >YouTube<sup style="size:5px;color:grey;">IN</sup></p></div>
+<button>YoutubeHome</button>
+
+</div>
+ 	<!--lefttnav-->     
+      
+
+<div class="centernav">
+          
+<form action="#">         
+          
+<input type="search"  placeholder"search" name="youtubesearch"/>
+          
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<div class="endicon"><i class="fa-solid fa-magnifying-glass"></i></div>
+<div class="hidebutton"><button>search</button> </div>
+</form>     
+
+<div class="mic"><i class="fa-solid fa-microphone"></i></div>
+ 
+<div class="hidevoicehint">search with your voice</div>           
+
+</div>
+ 	<!--centernav-->         
+          
+      
+      
+      
+
+<div class="rightnav">
+          
+<div class="create"><a href=""><i class="fa-solid fa-plus"></i></a>create</div>
+          
+<div class="bell"><a href=""><i class="fa-regular fa-bell"></i></a></div>
+ 
+<div class="hidenotification">notifications</div>
+<div class="profile">R</div> 
+<i class="fa-solid fa-ellipsis-vertical"></i>
+
+</div>
+  	<!--rightnav-->
+ </nav>    	<!--nav-->
+    
+</header>	<!--header-->
+
+
+
+<div class="container">
+
+<aside>
+<div class="home">
+<a href="#"><i class="fa-solid fa-house"></i></a>
+<a href="#"><small>Home</small></a></div>
+
+<div class="shorts">
+<a href="#"><i class="fa-solid fa-bolt"></i></a>
+<a href="#"><small>shorts</small></a></div>
+
+<div class="plus"><a href=""><i class="fa-solid fa-plus"></i></a></div>
+ 
+
+
+<div class="subscriptions">
+<a href="#"><i class="fa-solid fa-circle-play"></i></a>
+<a href="#"><small>subscriptions</small></a></div>
+
+<div class="you">
+<a href="#"><i class="fa-solid fa-user"></i></a>
+<a href="#"><small>you</small></a></div>
+
+</aside>
+
+<main>
+<div class="shortcenter">
+<div class="short1">
+<video controls loop  muted>
+
+<source src="./video/Dadaji Ka Mango Tree shorts shortsfeed shortvideo short shortsvideo mango ai dad.mp4" type="video/mp4">
+<source src= "./video/Dadaji Ka Mango Tree shorts shortsfeed shortvideo short shortsvideo mango ai dad.ogg" type="video/ogg">
+</video>
+
+<p style="color:white; font-family:arial;position:absolute;bottom:5px;text-align:center;line-height:20px;">
+<a href="" style="text-decoration:none;color:white;">#shorts</a> 
+Dadaji Ka Mango Tree shorts shortsfeed shortvideo short shortsvideo mango ai dad</p>
+</div>
+<div class="shortscol">
+
+<i class="fa-regular fa-thumbs-up"></i>
+<i class="fa-regular fa-thumbs-down"></i>
+<i class="fa-regular fa-message"></i>
+<i class="fa-solid fa-share-nodes"></i>
+<i class="fa-regular fa-comment-dots"></i>
+<i class="fa-regular fa-heart"></i>
+<i class="fa-solid fa-ellipsis-vertical"></i>
+</div>
+
+</div>
+
+</main>
+
+
+</body>
+</html>

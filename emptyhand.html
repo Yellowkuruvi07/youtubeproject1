@@ -1,0 +1,301 @@
+<!doctype html>
+<html>
+<head>
+<title>
+</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>      
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+.overall{
+height:100vh;
+width:90vw;
+margin:auto;
+font-family:arial;
+
+display:flex;
+gap:2%;
+}
+.left{
+height:100%;
+width:53%;
+
+}
+.invideo{
+height:84%;
+width:100%;
+border-radius:10%;
+box-shadow:2px 2px 1px #E4EDED;
+}
+
+.invideo>video{
+height:100%;
+width:100%;
+border-radius:2%;
+}
+.thumbnail{
+margin-top:1%;
+height:15%;
+width:100%;
+border-radius:10px;
+
+display:flex;
+
+justify-content:space-evenly;
+align-items:center;
+}
+button{
+outline:none;
+border:none;
+background:black;
+color:white;
+font-weight:bold;
+border-radius:10px;
+height:30%;
+width:12%;
+}
+.channeldp{
+height:50px;
+width:50px;
+border-radius:50%;
+
+background:url("./images/mthand.jpg");
+background-size:100% 100%;
+
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+.right{
+height:100%;
+width:45%;
+border-radius:10px;
+
+}
+.videoinad{
+height:25%;
+width:100%;
+background:url("./images/adimgcaption2.jpg");
+background-size:100% 100%;
+background-repeat:no-repeat;
+border:1px solid #E4EDED;
+border-radius:10px;
+}
+
+.videointopics{
+height:5%;
+width:100%;
+margin-top:4%;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+}
+ul{
+height:100%;
+width:100%;
+list-style-type:none;
+display:flex;
+align-items:center;
+justify-content:space-evenly;
+
+}
+
+.videointopics ul li a{
+text-decoration:none;
+font-family:calibri;
+
+border-radius:3px;
+
+}
+
+
+.videoinrow{
+height:20%;
+width:100%;
+margin-top:2%;
+border-radius:10px;
+
+display:flex;
+gap:5%;
+
+}
+.sidevideo1,.sidevideo2,.sidevideo3{
+height:100%;
+width:50%;
+border:1px solid #E4EDED;
+border-radius:10px;
+}
+
+
+.sidevideo1>video,.sidevideo2>video,.sidevideo3>video{
+height:100%;
+width:100%;
+border-radius:10px;
+}
+
+.videocaption{
+height:100%;
+width:45%;
+border:1px solid #E4EDED;
+border-radius:10px;
+
+display:flex;
+align-items:center;
+position:relative;
+}
+
+.videocaption .fa-fire{
+color:red;
+}
+
+
+@media (max-width:575px){
+
+.overall{
+height:100vh;
+width:100vw;
+flex-direction:column;
+}
+.left{
+width:100%;
+
+}
+.right{
+width:100%;
+}
+.thumbnail>img,.thumbnail>button{
+display:none;
+}
+
+}
+
+
+
+
+
+</style>
+</head>
+<body>
+
+<div class="overall">
+
+<div class="left">
+
+<div class="invideo">
+<video controls loop  muted>
+
+<source src="./video/Nanba Oh Nanba all my friends are toxic Ep 04  Tamil.mp4" type="video/mp4">
+<source src= "./video/Nanba Oh Nanba all my friends are toxic Ep 04  Tamil.ogg" type="video/ogg">
+</video>
+
+</div>
+
+<div class="thumbnail">
+<div class="channeldp"></div>
+<p><b>EMPTYHAND</b>
+FUUNY troll video blasted<i class="fa-solid fa-face-grin-squint-tears" style="color:yellow;"></i>
+</p>
+<button>subscribe</button>
+<img src="./icon/like.png"/>
+<img src="./icon/dislike.png"/>
+<img src="./icon/share.png"/>
+<img src="./icon/bellnotification.png"/>
+<i class="fa-solid fa-ellipsis-vertical"></i>
+</div>
+
+
+</div>
+
+
+<div class="right">
+
+<div class="videoinad">
+
+
+</div>
+
+<div class="videointopics">
+
+<ul>
+<li><a href="#">Bigboss</a></li>
+<li><a href="#">satire</a></li>
+<li><a href="#">news</a></li>
+<li><a href="#">music</a></li>
+<li><a href="#">live</a></li>
+<li><a href="#">trending</a></li>
+<li><a href="#">shorts</a></li>
+<li><a href="#">devotional</a></li>
+</ul>
+
+</div>
+
+<div class="videoinrow">
+<div class="sidevideo1">
+<video controls loop muted>
+<source src="./video/The Avengers - Im Always Angry - Hulk SMASH Scene - Movie CLIP HD.mp4" type="video/mp4">
+<source src="./video/The Avengers - Im Always Angry - Hulk SMASH Scene - Movie CLIP HD.ogg" type="video/ogg">
+</video>
+</div>
+<div class="videocaption">
+<p>The Avengers - Im Always Angry - <br>
+Hulk SMASH Scene<br>
+<i class="fa-solid fa-fire"></i><i class="fa-solid fa-fire"></i></p>
+<i class="fa-solid fa-ellipsis-vertical" style="color:grey;position:absolute; right:0;bottom:2px;"></i>
+
+
+</div>
+</div>
+
+<div class="videoinrow">
+<div class="sidevideo2">
+<video controls loop muted>
+<source src="./video/Jumanji The Next Level Baboon Attack Bridge Scene Kevin Hart, Jack Black 4K HD C.mp4" type="video/mp4">
+<source src="./video/Jumanji The Next Level Baboon Attack Bridge Scene Kevin Hart, Jack Black 4K HD C.ogg"type="video/ogg">
+</video>
+
+</div>
+<div class="videocaption">
+<p>Jumanji The Next Level Baboon Attack Bridge <br>
+Scene Kevin Hart, Jack Black 4K HD C</p>
+<i class="fa-solid fa-ellipsis-vertical" style="color:grey;position:absolute; right:0;bottom:2px;"></i>
+
+
+</div>
+</div>
+
+
+
+<div class="videoinrow">
+<div class="sidevideo3">
+<video controls loop muted>
+<source src="./video/Actors Interview troll  Rajinikanth Vanitha Vijay Speech  Today Trending Troll.mp4" type="video/mp4">
+<source src="./video/Actors Interview troll  Rajinikanth Vanitha Vijay Speech  Today Trending Troll.ogg"type="video/ogg">
+</video>
+</div>
+<div class="videocaption">
+<p>Actors Interview troll  Rajinikanth <br>
+Vanitha Vijay Speech  Today Trending Troll</p>
+<i class="fa-solid fa-ellipsis-vertical" style="color:grey;position:absolute; right:0;bottom:2px;"></i>
+
+</div>
+</div>
+
+
+
+
+
+
+
+</div>
+
+</div>
+
+</body>
+</html>
